@@ -7,9 +7,9 @@
         font-weight: 500;
     }
     .signup-container{
-    width: 100%;
-    padding: 10px 45px;
-}
+        width: 100%;
+        padding: 10px 45px;
+    }
 }@media (max-width: 600px) {
     .reg-subtitle{
         font-size: 16px;
@@ -19,9 +19,9 @@
         font-weight: 500;
     }
     .signup-container{
-    width: 100%;
-    padding: 10px 40px;
-}
+        width: 100%;
+        padding: 10px 40px;
+    }
 }
 @media (max-width: 430px) {
     .reg-subtitle{
@@ -32,8 +32,8 @@
         font-weight: 500;
     }
     .signup-container{
-    width: 100%;
-    padding: 10px 35px;
+        width: 100%;
+        padding: 10px 35px;
     }
     .reg-login{
         font-size: 16px;
