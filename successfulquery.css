@@ -1,0 +1,27 @@
+@media (max-width: 768px) {
+    .message-2{
+        font-size: 18px;
+    }
+    .section-4{
+    width: 100%;
+    padding: 10px 45px;
+    }
+}
+@media (max-width: 600px) {
+    .section-4{
+        width: 100%;
+        padding: 10px 40px;
+    }
+}
+@media (max-width: 430px) {
+    .section-4{
+        width: 100%;
+        padding: 10px 35px;
+    }
+}
+@media (max-width: 380px) {
+    .section-4{
+        width: 100%;
+        padding: 10px 30px;
+    }
+}

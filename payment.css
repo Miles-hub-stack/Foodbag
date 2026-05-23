@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.section-5{
+    width: 100%;
+    padding: 10px 52px;
+}
+.nav-bar{
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+}
+.nav-text{
+    letter-spacing: 0%;
+    font-size: 20px;
+    color: black;
+    font-weight: 500;
+}
+.nav-text span{
+    color: red;
+}
+.list{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+.btn-1{
+    width: 92px;
+    height: 40px;
+    color: rgb(183,98,98);
+    background-color: rgb(255,255,255);
+    border-radius: 5px;
+    /* margin-top: 42px; */
+    border-color: rgb(183,98,98);
+    cursor: pointer;
+}
+.list p{
+    /* margin-top: 50px; */
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(105, 105, 105, 1);
+}
+.list a{
+    /* margin-top: 50px; */
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(105, 105, 105, 1);
+    text-decoration: none;
+}
+#homeText3{
+    color: rgba(105, 105, 105, 1);
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+}
+#cartText{
+    color: rgba(105, 105, 105, 1);
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+}
+.nav span{
+    color: black;
+    font-weight: bold;
+}
+.message-1{
+    font-size: 30px;
+    font-weight: 500;
+    margin-top: 30px;
+}
+.message-2{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(173, 76, 76, 1);
+}
+.message-3{
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 40px;
+}
+.message-4{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(105, 105, 105, 1);
+}
+.radio{
+    display: flex;
+    justify-content: space-between;
+}
+.message-5{
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+.input-box{
+    width: 100%;
+    height: 60px;
+    border-radius: 5px;
+    padding-left: 10px;
+    font-size: 20px;
+    font-weight: 400;
+    /* color: rgb(114, 112, 112); */
+    border: 1px solid rgba(196, 196, 196, 1);
+    margin-top: 10px;
+    
+}
+.line{
+    border-bottom: 1px solid rgba(196, 196, 196, 1);
+    margin-top: 50px;
+}
+.date{
+    width: 100%;
+}
+.cvc{
+    width: 100%;
+}
+.details{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+.btn-2{
+    width: 100%;
+    height: 60px;
+    background-color: rgba(173, 76, 76, 1);
+    color: white;
+    font-size: 16px;
+    margin-top: 50px;
+    border-radius: 5px;
+    border-style: none;
+    cursor: pointer;
+}
+.cardtype{
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+}
+.hidden1{
+    display: none;
+}
+.hidden2{
+    display: none;
+}
+.hidden3{
+    display: none;
+}
+.field1{
+    background: rgb(236, 209, 209);
+    color: rgb(236, 75, 75);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex; 
+    gap: 10px;
+    width: auto;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+.hiddenfield{
+    display: none;
+}
+.field2{
+    background: rgb(236, 209, 209);
+    color: rgb(236, 75, 75);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex; 
+    gap: 10px;
+    width: auto;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+.hiddenfield2{
+    display: none;
+}
+.field3{
+    background: rgb(236, 209, 209);
+    color: rgb(236, 75, 75);
+    /* text-align: center; */
+    align-items: center;
+    /* justify-content: center; */
+    padding: 8px 10px;
+    font-size: 10px;
+    font-weight: 600;
+    display: flex; 
+    gap: 10px;
+    width: auto;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+.hiddenfield3{
+    display: none;
+}
+.field4{
+    background: rgb(236, 209, 209);
+    color: rgb(236, 75, 75);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 400;
+    display: flex; 
+    gap: 10px;
+    width: auto;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+.hiddenfield4{
+    display: none;
+}
+.error{
+    position: fixed;
+    background: rgb(182, 83, 83);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 16px;
+}
+.hidden5{
+    display: none;
+}

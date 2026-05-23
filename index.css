@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.section-1{
+    width: 100%;
+    padding: 10px 52px;
+}
+/* a {
+    color: rgba(105, 105, 105, 1);
+    list-style: none;
+    text-decoration: none;
+} */
+.nav-bar{
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid black; */
+}
+.nav-text{
+    letter-spacing: 0%;
+    font-size: 22px;
+    color: black;
+    font-weight: 500;
+}
+.nav-text span{
+    color: red;
+}
+.list{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+.btn-1{
+    width: 92px;
+    height: 40px;
+    color: rgb(183,98,98);
+    background-color: rgb(255,255,255);
+    border-radius: 5px;
+    /* margin-top: 42px; */
+    border-color: rgb(183,98,98);
+    cursor: pointer;
+}
+.list p{
+    /* margin-top: 50px; */
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(105, 105, 105, 1);
+}
+.list a{
+    /* margin-top: 50px; */
+    font-size: 19px;
+    font-weight: 400;
+    color: rgba(105, 105, 105, 1);
+    text-decoration: none;
+}
+.name{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 100%;
+    margin-top: 60px;
+    color: rgba(78, 77, 77, 1);
+}
+.message-1{
+    text-align: center;
+    font-weight: 400;
+    line-height: 100%;
+    margin-top: 10px;
+    color: rgba(78, 77, 77, 1);
+    font-size: 20px;
+}
+.message-2{
+    font-size: 20px;
+    font-weight: 500;
+    /* margin-left: 50px; */
+    margin-top: 30px;
+}
+/* .input-container{
+    width: 100%;
+    padding: 10px 52px;
+} */
+.input-box{
+    position: relative;
+    width: 100%;
+    min-height: 60px;
+    font-size: 20px;
+    font-weight: 400;
+    border-radius: 5px;
+    padding-left: 10px;
+    /* color: rgba(105, 105, 105, 1); */
+    border: 1px solid rgba(196, 196, 196, 1);
+    margin-top: 8px;
+}
+.arrow{
+    position: absolute;
+}
+.message-3{
+    font-size: 20px;
+    font-weight: 500;
+    /* margin-left: 50px; */
+    margin-top: 50px;
+}
+.food-type{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    margin-top: 20px;
+    width: 100%;
+}
+.rectangle{
+    width: 295px;
+    height: 169px;
+    box-shadow: 0 0 20px 5px rgba(0,0,0,0.1);
+    padding: 25px;
+}
+.message-4{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    color: rgba(165, 165, 165, 1);
+    margin-top: 10px;
+}
+.message-5{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: rgba(165, 165, 165, 1);
+    margin-top: 10px;
+}
+/* .food-type-container{
+    width: 100%;
+    padding: 10px 52px;
+} */
+.message-6{
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 100%;
+    color: rgba(78, 77, 77, 1);
+    text-align: center;
+    margin-top: 80px;
+}
+.location{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.rectangle-1{
+    width: 295px;
+    height: 300px;
+    /* text-align: center; */
+    /* border: 1px solid black; */
+    padding: 10px;
+}
+.message-7{
+    font-size: 22px;
+    font-weight: 500;
+    color: rgba(105, 105, 105, 1);
+    line-height: 100%;
+    text-align: center;
+}
+.message-8{
+    margin-top: 10px;
+    font-weight: 400;
+    font-size: 18px;
+    color: rgba(165, 165, 165, 1);
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+.message-9{
+    text-align: center;
+    font-size: 18px;
+    line-height: 100%;
+    font-weight: 400;
+    color:  rgba(105, 105, 105, 1);
+    margin-top: 90px;
+}
+.socials{
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.copyright{
+    display: flex;
+    justify-content: space-between;
+    color:  rgba(105, 105, 105, 1);
+    font-weight: 400;
+    font-size: 18px;
+    margin-top: 50px;
+}
+/* .Israel{
+    min-height: 30px;
+    width: 100%;
+    margin-top: 20px;
+    border: 1px solid black;
+} */

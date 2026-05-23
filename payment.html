@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link rel="stylesheet" href="/payment.css">
+    <link rel="stylesheet" href="/paymentquery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="payError" class="error hidden5">
+        All fields must be filled
+    </div>
+    <div class="section-5">
+        <div class="nav-bar">
+            <div class="nav-text">
+                Food<span>Bag</span>
+            </div>
+            <div class="list">
+                <a href="/Vendors.html">Vendors</a>
+                <a href="/cart.html">Cart</a>
+                <!-- <p>Login</p> -->
+                <!-- <button class="btn-1">Sign up</button> -->
+            </div>
+        </div>
+        <div class="nav">
+           <span id="homeText3">Home</span> > <span id="cartText">Cart</span> > <span>Verification</span>
+        </div>
+        <p class="message-1">Verification</p>
+        <p class="message-2">Confirm address & Payment</p>
+        <p class="message-3">Delivery Address</p>
+        <div class="radio">
+            <p class="message-4">Your order will be delivered to your address</p>
+            <input type="radio" style="accent-color: rgba(173, 76, 76, 1);">
+        </div>
+        <p class="message-5">Total Amount</p>
+        <input type="text" class="input-box" id="amount" readonly="">
+        <p class="message-5">Phone number</p>
+        <input type="text" inputmode="numeric" maxlength="11" class="input-box"  id="phone" placeholder="">
+        <div class="field1 hiddenfield" id="field11">
+            <i class="fa-solid fa-info" style="color: hsl(0, 81%, 61%);"></i>
+            <p>This field needs to be filled!</p>
+        </div>
+        <p class="line"></p>
+        <p class="message-5">Card Number</p>
+        <input inputmode="numeric" class="input-box" id="length" placeholder="">
+        <div class="cardtype">
+            <img src="/mastercard.png" alt="Mastercard" width="35px" height="25px" class="hidden1" id="cardType1">
+            <img src="/visa.png" alt="Visa" width="35px" height="25px" class="hidden2" id="cardType2">
+            <img src="/verve.png" alt="verve" width="35px" height="25px" class="hidden3" id="cardType3">
+        </div>
+        <div class="field2 hiddenfield2" id="field22">
+            <i class="fa-solid fa-info" style="color: hsl(0, 81%, 61%);"></i>
+            <p>This field needs to be filled!</p>
+        </div>
+        <p class="message-5">Card name</p>
+        <input type="text" class="input-box" id="cardName" placeholder="">
+        <div class="field4 hiddenfield4" id="field44">
+            <i class="fa-solid fa-info" style="color: hsl(0, 81%, 61%);"></i>
+            <p>This field needs to be filled!</p>
+        </div>
+        <div class="details">
+            <div class="date">
+                <p class="message-5">Expiry date</p>
+                <input type="date" class="input-box" id="date1">
+            </div>
+            <div class="cvc">
+                <p class="message-5">CVC</p>
+                <input type="text" inputmode="numeric" maxlength="3" class="input-box" id="cvc-1" placeholder="">
+                <div class="field3 hiddenfield3" id="field33">
+                    <i class="fa-solid fa-info" style="color: hsl(0, 81%, 61%);"></i>
+                    <p>This field needs to be filled!</p>
+                </div>
+            </div>
+        </div>
+        <button class="btn-2" id="PayBtn">Pay</button>
+    </div>
+    <script src="/payment.js"></script>
+</body>
+</html>

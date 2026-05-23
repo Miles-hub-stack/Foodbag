@@ -1,0 +1,50 @@
+@media(max-width: 768px) {
+  .section-3 {
+    width: 100%;
+    padding: 10px 45px;
+  }
+}
+@media(max-width: 550px) {
+  .food-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .rectangle {  
+    display: flex;
+    flex-direction: column;
+  }
+  .rectangle img {
+    width: 100%;
+    height: auto;
+  }
+  .section-3 {
+  width: 100%;
+  padding: 10px 30px;
+  }
+  .num {
+    margin-top: 15px;
+    gap: 10px;
+  }
+  .message-2{
+    font-weight: 600;
+  }
+   .popup2{
+    top: 12%;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 16px;
+  }
+}
+@media(max-width: 430px) {
+  .section-3 {
+  width: 100%;
+  padding: 10px 25px;
+  }
+   .popup2{
+    top: 11%;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 12px;
+  }
+}
